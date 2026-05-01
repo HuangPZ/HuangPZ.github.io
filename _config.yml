@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Pengzhi Huang"
 title_separator          : "-"
 name                     : &name "Pengzhi Huang"
-description              : &description "Ph.D. candidate at Cornell ECE researching secure and privacy-preserving computing, cryptographic protocols, secure multiparty computation, trusted hardware, differential privacy, and adversarial attacks."
+description              : &description "Ph.D. candidate at Cornell ECE researching secure and privacy-preserving computing, cryptographic protocols, secure multiparty computation, trusted hardware, and adversarial attacks."
 url                      : "https://huangpz.github.io" # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # The subpath of your site, e.g. "/blog"
 repository               : "HuangPZ/huangpz.github.io"
@@ -34,10 +34,10 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=7gr3AJEAAAAJ&hl=en&oi=sra"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : # URL
+  orcid            : "https://orcid.org/0009-0002-4315-7254"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
@@ -151,7 +151,7 @@ social:
   name                   : *name
   links:
     - "https://huangpz.github.io"
-    - "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+    - "https://scholar.google.com/citations?user=7gr3AJEAAAAJ&hl=en&oi=sra"
     - "https://github.com/HuangPZ"
 
 
@@ -223,16 +223,7 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
