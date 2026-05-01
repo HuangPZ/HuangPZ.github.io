@@ -85,10 +85,11 @@ author:
 publication_category:
   conferences:
     title: "Conference Papers"
-  manuscripts:
-    title: "Preprints"
   journal:
     title: "Journal Articles"
+  manuscripts:
+    title: "Preprints"
+
 
 
 # Site Settings
