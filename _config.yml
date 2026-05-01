@@ -22,7 +22,7 @@ repository               : "HuangPZ/huangpz.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "IMG_20240113_131055.jpg"
   name             : "Pengzhi Huang"
   pronouns         : # example: "she/her"
   bio              : "Ph.D. candidate in Electrical and Computer Engineering at Cornell University. My research focuses on secure and privacy-preserving computing, including cryptographic protocols, secure multiparty computation, trusted hardware, differential privacy, and adversarial attacks."
@@ -83,12 +83,13 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: "Books"
-  manuscripts:
-    title: "Journal Articles"
   conferences:
     title: "Conference Papers"
+  manuscripts:
+    title: "Preprints"
+  journal:
+    title: "Journal Articles"
+
 
 # Site Settings
 teaser                   : # filename of teaser fallback teaser image placed in /images/ for social media previews

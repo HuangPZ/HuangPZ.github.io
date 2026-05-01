@@ -1,7 +1,7 @@
 ---
 title: "Efficient Privacy-Preserving Machine Learning with Lightweight Trusted Hardware"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/2024-10-01-lightweight-trusted-hardware
 excerpt: 'This paper proposes Stamp, a lightweight trusted-hardware-assisted framework for improving the efficiency of privacy-preserving machine learning based on secure multiparty computation.'
 date: 2024-10-01

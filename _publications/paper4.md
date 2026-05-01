@@ -1,7 +1,7 @@
 ---
 title: "Attacking and Defending Deep-Learning-Based Off-Device Wireless Positioning Systems"
 collection: publications
-category: manuscripts
+category: journal
 permalink: /publication/2024-08-01-off-device-wireless-positioning
 excerpt: 'This paper studies standard-compliant adversarial attacks against deep-learning-based off-device wireless positioning systems and discusses corresponding defense mechanisms.'
 date: 2024-08-01
